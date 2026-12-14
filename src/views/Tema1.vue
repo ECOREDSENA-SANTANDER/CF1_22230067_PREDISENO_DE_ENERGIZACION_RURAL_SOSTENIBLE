@@ -283,7 +283,7 @@
                     i.fas.fa-circle-check
                     p.mb-0 #[b Pequeñas y microcentrales hidroeléctricas (PCH):] ideales para comunidades cercanas a cursos de agua con caudales estables. Son fuentes de energía firme (24/7), pero requieren una inversión inicial y un impacto ambiental mayor que el FV.
 
-    p.mb-0(data-aos="fade-right") El conocimiento de estas tecnologías permite al futuro profesional identificar la solución FNCER más apropiada para la comunidad, un paso crucial en la fase de diagnóstico y prediseño del proyecto.
+    p.mb-0 El conocimiento de estas tecnologías permite al futuro profesional identificar la solución FNCER más apropiada para la comunidad, un paso crucial en la fase de diagnóstico y prediseño del proyecto.
 
 
 </template>

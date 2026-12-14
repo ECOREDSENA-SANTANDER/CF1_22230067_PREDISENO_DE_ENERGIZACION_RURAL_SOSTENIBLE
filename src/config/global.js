@@ -138,7 +138,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/CF1_22230067_DU.pdf',
+        download: 'downloads/22230067_CF01_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -189,7 +189,7 @@ export default {
     {
       termino: 'IPSE',
       significado:
-        ' Instituto de Planificación y Promoción de Soluciones Energéticas para las zonas no interconectadas.',
+        ' Instituto de Planificación y Promoción de Soluciones Energéticas para las Zonas No Interconectadas.',
     },
     {
       termino: 'Modelo de gestión y operación',
@@ -306,12 +306,12 @@ export default {
       autores: [
         {
           nombre: 'Yineth Ibette González Quintero',
-          cargo: 'Validadora de recursos educativos digitales',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Sandra Liliana Cristancho Cruz',
-          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora para contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],

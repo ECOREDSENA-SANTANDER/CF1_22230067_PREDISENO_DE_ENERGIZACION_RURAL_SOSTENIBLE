@@ -363,10 +363,10 @@
                   tbody
                     tr
                       td.bgw.text-center #[b 1]
-                      td.bgw Iluminación (4 x 7W)
+                      td.bgw Iluminación (4 x 7 W)
                       td.bgw 28
                       td.bgw 5
-                      td.bgw 28 x 5= 140
+                      td.bgw 28 x 5 = 140
                     tr
                       td.bgr.text-center #[b 2]
                       td.bgr Radio/cargador
