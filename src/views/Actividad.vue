@@ -610,7 +610,7 @@ export default {
             },
             {
               id: 'c',
-              texto: 'Iluminación LED de bajo consumo diseñada para 12V.',
+              texto: 'Iluminación LED de bajo consumo diseñada para 12 V.',
               esCorrecta: true,
             },
             {
